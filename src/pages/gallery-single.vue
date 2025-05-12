@@ -12,6 +12,11 @@
 						</p>
 					</div>
 				</div>
+				<h2 style="padding: 40px 0 30px 0; font-weight: 500;">场景视频</h2>
+
+				<iframe style="display: block; max-width: 960px; width: 100%; max-height: 540px; height: 60vw; margin: 20px auto;"
+				 src="//player.bilibili.com/player.html?isOutside=true&aid=114472907770154&bvid=BV13E5uzAEwf&cid=29858661837&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+
 				<h2 style="padding: 40px 0 30px 0; font-weight: 500;">最新上传</h2>
 				<div class="grid-single">
 					<div class="grid-sizer">
@@ -68,9 +73,11 @@ import {
 	computed
 } from 'vue'
 
-
-
 const images = reactive([
+	{ img: '20250512-1.jpg', type: 'news' },
+	{ img: '20250512-2.jpg', type: 'news' },
+	{ img: '20250512-3.jpg', type: 'news' },
+	{ img: '20250512-4.jpg', type: 'news' },
 	{ img: '20250304-1.jpg', type: 'news' },
 	{ img: '20250304-2.jpg', type: 'news' },
 	{ img: '20250304-3.jpg', type: 'news' },

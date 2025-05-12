@@ -9,6 +9,33 @@
 					<!-- Slide START -->
 					<div class="swiper-slide animeslide-slide">
 						<div class="banner-item-bg">
+							<div style="background-image: url(/images/works/20250512-1.jpg);"></div>
+						</div>
+						<div class="banner-item" style="background-image: url(/images/works/20250512-1.jpg);">
+							<div class="banner-content">
+								<div class="banner-title-mini" data-animate="bottom">Design</div>
+								<h1 class="h1 banner-title" data-animate="bottom">废旧公寓场景</h1>
+								<div class="banner-desc" data-animate="bottom">
+									<p>
+										画面的中央，可以看到红白相间的路障和橙色的安全锥，以及一把红色的梯子，进一步印证了这里可能是一个废弃的工地或正在进行某种改造。远处的光线较为明亮，可以看到一些模糊的建筑结构。
+									</p>
+									<p>
+										画面的右侧，一个阴暗的室内空间里，墙壁上布满了涂鸦，还有一张摆放着杂物的桌子。整个场景呈现出一种荒凉和破败的感觉，但同时也暗示着某种潜在的活动或未来的可能性。
+									</p>
+								</div>
+								<div class="banner-btn" data-animate="bottom">
+									<a class="link-portfolio" href="/gallery-single">查看更多作品
+										<img src="/images/arrow-right.svg" alt="">
+										<span class="right-border"></span>
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!-- Slide END -->
+					<!-- Slide START -->
+					<!-- <div class="swiper-slide animeslide-slide">
+						<div class="banner-item-bg">
 							<div style="background-image: url(/images/works/2-tic.jpg);"></div>
 						</div>
 						<div class="banner-item" style="background-image: url(/images/works/2-tic.jpg);">
@@ -27,7 +54,7 @@
 								</div>
 							</div>
 						</div>
-					</div>
+					</div> -->
 					<!-- Slide END -->
 					<!-- Slide START -->
 					<div class="swiper-slide animeslide-slide">
