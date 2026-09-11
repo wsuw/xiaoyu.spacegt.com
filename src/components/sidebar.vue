@@ -17,6 +17,9 @@
 						<router-link to="/gallery-single">作品画廊</router-link>
 					</li>
 					<li>
+						<a href="https://yu-storybook.wsuw.com/" target="_blank">故事书</a>
+					</li>
+					<li>
 						<router-link to="/contact">联系</router-link>
 					</li>
 				</ul>
